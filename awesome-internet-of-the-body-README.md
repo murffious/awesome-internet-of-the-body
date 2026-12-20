@@ -259,6 +259,7 @@ Apps that log subjective state — mood, pain, symptoms — as first-class body 
 - ⚪ [Chronic Insights / Flaredown](https://flaredown.com/) — open-feeling chronic-illness symptom tracker. `live + history`
 - ⚪ [eMoods](https://emoodtracker.com/) — bipolar and mood charting with export for clinicians. `live + history`
 - ⚪ [PTSD Coach](https://www.ptsd.va.gov/appvid/mobile/ptsdcoach_app.asp) — VA symptom-management app with self-assessment tools. `live + history`
+- ⚪ [TriLog](https://trilog.app) — first-person logging of energy, mood, symptoms, and habits on one timeline; on-device, no account. `live + history`
 
 ---
 
